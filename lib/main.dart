@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("📷Galeria de imagens📷"),centerTitle: true,),
+      appBar: AppBar(title: Text("📷Galeria de imagens📷"),centerTitle: true, backgroundColor: Colors.blueAccent,),
       body: Padding(
         padding: const EdgeInsets.all(8),
         child: Column(
